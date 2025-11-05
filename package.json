@@ -1,0 +1,10 @@
+{
+  "name": "wappler_desktop_app",
+  "version": "1.0.0",
+  "dependencies": {
+    "@capacitor/core": "^7.4.3"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "^7.4.4"
+  }
+}
