@@ -26,6 +26,7 @@
     "capacitor": {
       "checked": true
     },
-    "platform": "web"
+    "platform": "android",
+    "target": ""
   }
 }
